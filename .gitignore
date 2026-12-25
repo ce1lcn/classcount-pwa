@@ -1,0 +1,17 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+
+# Temporary and backup artifacts
+*.bak
+*.log
+*.tmp
+
+# Local personal data exports
+backup*.json
+kebiao*.json
